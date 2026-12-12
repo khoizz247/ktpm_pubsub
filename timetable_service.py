@@ -1,4 +1,3 @@
-"""Program 4: update a student's timetable from registration events."""
 import json
 from collections import defaultdict
 

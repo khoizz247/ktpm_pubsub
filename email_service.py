@@ -1,4 +1,3 @@
-"""Program 2: email notification consumer (console stand-in for an email API)."""
 import json
 
 from common import start_consumer

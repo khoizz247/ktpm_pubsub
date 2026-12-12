@@ -1,4 +1,3 @@
-"""Program 3: charge tuition once per notification, even after redelivery."""
 import json
 import os
 import sqlite3

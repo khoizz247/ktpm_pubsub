@@ -1,4 +1,3 @@
-"""Shared RabbitMQ topology and connection helpers."""
 import os
 
 import pika

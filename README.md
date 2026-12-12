@@ -29,6 +29,3 @@ python register.py SV001 CS101 3 --notification-id DEMO-01
 ```
 
 Mặc định phí là 1.000.000 đồng/tín chỉ; có thể đổi bằng biến `PRICE_PER_CREDIT`. Dịch vụ Thống kê là phần mở rộng dùng để minh họa câu 4.
-
-## Ghi chú
-Không đưa `tuition.db` vào gói nộp để tránh mang theo dữ liệu chạy thử. Khi khởi chạy, chương trình tự tạo database này.

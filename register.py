@@ -1,4 +1,3 @@
-"""Program 1: publish a course-registration notification."""
 import argparse
 import json
 import uuid
